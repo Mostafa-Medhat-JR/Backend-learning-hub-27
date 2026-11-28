@@ -8,6 +8,11 @@ export const register = async (req: Request, res: Response): Promise<Response> =
   // TODO: User.create(...)
   // TODO: 201 { message: "User registered successfully" }
   // TODO: wrap in try/catch -> 500
+
+
+
+
+  
   throw new Error("Not implemented");
 };
 
