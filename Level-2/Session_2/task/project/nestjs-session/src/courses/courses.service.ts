@@ -28,15 +28,15 @@ private courses:CreateCourseDto[] = [{id:1,title:"linux kernel",description:"ill
     return course
   }
 
-  getCourseById(id: string) {
-    const ID = Number(id)
-    const course = this.courses.find(course => course.id ==ID)
+  getCourseById(id: number) {
+  
+    const course = this.courses.find(course => course.id ==id)
     return course
     
   }
 
-  updateCourse(id: string, updatedCourse: UpdateCourseDto) {
-    const course = this.courses.find(course=>course.id === Number(id))
+  updateCourse(id: number, updatedCourse: UpdateCourseDto) {
+    const course = this.courses.find(course=>course.id === id)
     if(!course)
         throw new NotFoundException("cannot find course")
       
